@@ -1,16 +1,34 @@
-## Hi there 👋
+Hi, I'm Vikash Yadav 👋
 
-<!--
-**Vikash8423/Vikash8423** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Data Analyst | Python | SQL | Power BI | AI/ML
 
-Here are some ideas to get you started:
+I'm passionate about data analytics, business intelligence, and machine learning. I enjoy working with data to discover insights and solve real-world problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+👨‍💻 About Me
+
+- 🎓 B.Tech in Computer Science and Engineering
+- 📊 Interested in Data Analytics and Business Intelligence
+- 🐍 Working with Python, Pandas and NumPy
+- 🗄️ Practicing SQL and MySQL
+- 📈 Building interactive dashboards using Power BI
+- 🤖 Learning Machine Learning and AI
+
+🛠️ Technical Skills
+
+- Languages: Python, SQL
+- Data Analysis: Pandas, NumPy, Excel
+- Visualization: Power BI, Matplotlib, Seaborn
+- Database: MySQL
+- Other: DAX, Power Query, Data Cleaning, SSRS
+
+🚀 My Projects
+
+Coming Soon...
+
+📫 Connect With Me
+
+- https://github.com/vikash8423
+
+---
+
+⭐ Always learning, building and improving!
